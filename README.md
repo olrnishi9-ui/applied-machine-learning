@@ -23,6 +23,8 @@ One rule for everything, so any project is easy to find later:
 |---|---|---|---|
 | 01 | [SaaS Trial Conversion — Classification](projects/01-saas-trial-conversion-classification/) | Predicting which SaaS trial users upgrade to paid: logistic regression vs LDA vs KNN on trial-usage data | Complete |
 | 02 | [Resampling and Regularization](projects/02-resampling-and-regularization/) | Cross-validation for model choice, subset selection, and ridge/lasso on Boston housing and low-birth-weight data | Complete |
+| 03 | [Tree-Based Methods](projects/03-tree-based-methods/) | A pruned classification tree on OJ purchases, bagging and random forests on Credit, and tuned boosting on Hitters salaries (ISLR Ch. 8) | Complete |
+| 04 | [Neural Networks and Image Classification](projects/04-neural-networks-and-image-classification/) | An MLP for Auto fuel economy with width and dropout searches, a pretrained ResNet-50 classifying six photos, and two MNIST CNNs compared (ISLR Ch. 10) | Complete |
 
 More projects will be added with the next numbers.
 
